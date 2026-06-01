@@ -1,0 +1,42 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+             xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+             xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+      <modelVersion>4.0.0</modelVersion>
+
+      <parent>
+        <groupId>algo.course</groupId>
+        <artifactId>algorithm-course</artifactId>
+        <version>1.0-SNAPSHOT</version>
+        <relativePath>../pom.xml</relativePath>
+      </parent>
+
+      <artifactId>exercises</artifactId>
+      <packaging>pom</packaging>
+
+      <modules>
+<module>01-complexity</module>
+<module>02-arrays-strings</module>
+<module>03-linked-list</module>
+<module>04-stack-queue</module>
+<module>05-recursion-divide-conquer</module>
+<module>06-hash-table</module>
+<module>07-heap-priority-queue</module>
+<module>08-bst</module>
+<module>09-trie</module>
+<module>10-union-find</module>
+<module>11-bfs-dfs</module>
+<module>12-shortest-path</module>
+<module>13-mst</module>
+<module>14-network-flow</module>
+<module>15-dp-fundamentals</module>
+<module>16-interval-tree-dp</module>
+<module>17-bitmask-digit-dp</module>
+<module>18-dp-optimization</module>
+<module>19-segment-tree-bit</module>
+<module>20-string-algorithms</module>
+<module>21-greedy</module>
+<module>22-randomized</module>
+<module>23-complexity-theory</module>
+<module>24-system-design</module>
+      </modules>
+    </project>
